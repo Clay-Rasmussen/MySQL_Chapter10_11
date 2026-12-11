@@ -5,9 +5,9 @@
 
 - [Tech Stack](#tech-stack)
 - [Installation](#installation)
-- [Part I](#part-i)
-- [Part II](#part-ii)
-- [Part III](#part-iii)
+- [Whole Diagram](#whole-diagram)
+- [Each Table](#each-table)
+- [Validation](#validation)
 - [Help](#help)
 - [Author](#author)
 
@@ -30,7 +30,7 @@
 
 [Back to the top](#table-of-contents)
 
-## Part I
+## Whole Diagram
 
 ### What This Exercise Was About
 
@@ -49,7 +49,7 @@
 
 ---
 
-## Part II
+## Each Table
 
 ### What This Exercise Was About
 
@@ -67,7 +67,7 @@
 
 ---
 
-## Part III
+## Validation
 
 ### What This Exercise Was About
 
